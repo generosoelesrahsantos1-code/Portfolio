@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Esrah S. Generoso</title>
+
+  <!-- Fonts used in the design (Playfair Display for headings, Lora for text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Link to the JavaScript file for interactive functionality -->
+  <script src="../script.js" defer></script>
+
+  <!-- This page has its own CSS file -->
+  <link rel="stylesheet" href="generoso.css">
+</head>
+<body id="top">
+
+  <!-- ===== TOP BAR or HEADER ===== -->
+  <header class="topbar">
+    <a href="index.html" class="topbar__logo">News Portfolio</a>
+
+    <nav class="topbar__nav" aria-label="Main navigation">
+      <!-- These go back to the home page. #top and #faces are anchor links to a spot on that page -->
+      <a href="../Main/index.html">Home</a>
+      <a href="../Main/index.html#faces" aria-current="page">About Us</a>
+      <a href="project.html">Our Project</a>
+    </nav>
+
+    <span class="topbar__group">Group 3</span>
+  </header>
+
+  <!-- ===== MASTHEAD (SBIT - 1F) ===== -->
+  <section class="masthead">
+    <p class="masthead__side masthead__side--left">
+      Quezon City<br>University<br>//<br>BS Information<br>Technology
+    </p>
+
+    <h1 class="masthead__title">SBIT - 1F</h1>
+
+    <p class="masthead__side masthead__side--right">
+      Technology<br>//<br>Programming<br>Web Development<br>Digital Creativity
+    </p>
+  </section>
+
+  <!-- ===== MEMBER PROFILE ===== -->
+  <main class="profile">
+
+    <!-- LEFT COLUMN: portrait + about me -->
+    <section class="profile__left">
+      <h2 class="profile__heading">Member Profile</h2>
+
+      <img class="profile__portrait" src="Esrah_Portrait_Photo.png" alt="The portrait photo">
+
+      <h3 class="about__title">About Me</h3>
+      <p class="about__text">
+        Hi! I’m Sophia, a student from Quezon City University, and I’m passionate
+        about creating clean, responsible, and user-friendly web experiences. I enjoy
+        turning ideas into functional and visually appealing designs. Outside of coding,
+        you’ll probably find me gaming, exploring new music, or capturing moments
+        through my camera.
+      </p>
+    </section>
+
+    <!-- RIGHT COLUMN: big photo, name, facts, favourite music -->
+    <section class="profile__right">
+      <img class="profile__cover" src="Esrah_Selfie.png" alt="Selfie photo">
+
+      <h2 class="profile__name">EL ESRAH S. GENEROSO</h2>
+
+      <div class="details">
+
+        <!-- dl = a list of "label + value" pairs (term and description) -->
+        <dl class="facts">
+          <div class="fact">
+            <dt>Birthday</dt>
+            <dd>March 12, 2009</dd>
+          </div>
+          <div class="fact">
+            <dt>Sports</dt>
+            <dd>Volleyball and Swimming</dd>
+          </div>
+          <div class="fact">
+            <dt>Dream Job</dt>
+            <dd>Business Analyst and CEO</dd>
+          </div>
+          <div class="fact">
+            <dt>Favourite Quote</dt>
+            <dd class="fact__quote">“Small progress is still a progress”</dd>
+          </div>
+        </dl>
+
+        <div class="music">
+          <h3 class="music__title">Favourite Music</h3>
+          <img class="music__cover" src="Misteryoso.png" alt="Favourite music album cover">
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== INTEREST + ACADEMICS ===== -->
+  <section class="lists">
+
+    <div class="lists__col">
+      <h2 class="lists__title">Interest</h2>
+      <ul class="interest">
+        <li>Gaming</li>
+        <li>Camping</li>
+        <li>Cooking</li>
+        <li>Watching K-Drama</li>
+        <li>Watching A.I. Drama</li>
+        <li>Listening to Music</li>
+        <li>Travelling</li>
+      </ul>
+    </div>
+
+    <div class="lists__col">
+      <h2 class="lists__title">Academics</h2>
+      <ul class="academics">
+        <li>
+          Elementary (Year)
+          <ul>
+            <li>Deped Elementary School</li>
+            <li>With Honors</li>
+          </ul>
+        </li>
+        <li>
+          Junior High School (Year)
+          <ul>
+            <li>Quezon City Business High School</li>
+            <li>With Honors</li>
+          </ul>
+        </li>
+        <li>
+          Senior High School (Year)
+          <ul>
+            <li>University of the City of Caloocan Inc.</li>
+            <li>With High Honors</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>SCHOOL PURPOSES ONLY - 2026</p>
+  </footer>
+
+</body>
+</html>

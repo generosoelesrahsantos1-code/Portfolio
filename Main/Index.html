@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News Portfolio | SBIT - 1F</title>
+
+  <!-- Preconnect to Google Fonts, Responsible for the Fonts Used in the Design -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+  
+  <!-- Link to the JavaScript file for interactive functionality -->
+  <script src="../script.js" defer></script> <!-- The defer attribute ensures the script runs after the HTML is fully parsed. -->
+  <!-- We add ../ for the relative path, like if it is outside of the current folder -->
+  <!-- If it is inside the same folder, you can use just the filename -->
+  <!-- If it is in a subfolder (not the root folder), you can use the relative path like ../subfolder name/ -->
+
+  <!-- Link to the CSS file for styling the page -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body id="index">
+
+  <!-- ===== TOP BAR or HEADER ===== -->
+  <header class="topbar">
+    <a href="index.html" class="topbar__logo">News Portfolio</a>
+
+    <nav class="topbar__nav" aria-label="Main navigation">
+      <a href="#index" aria-current="page">Home</a>
+      <a href="#faces">About Us</a> <!-- Link to the "Faces Behind the Story" section. 
+      Instead of normal href that goes to another page, we used an anchor link (#): 
+      it scrolls to a spot on this same page — it finds the id -->
+      <a href="project.html">Our Project</a>
+    </nav>
+
+    <span class="topbar__group">Group 3</span>
+  </header>
+
+  <main class="page">
+
+    <!-- ===== MASTHEAD ===== -->
+    <section class="masthead">
+      <p class="masthead__side masthead__side--left">
+        Quezon City<br>University<br>//<br>BS Information<br>Technology
+      </p>
+
+      <h1 class="masthead__title">SBIT - 1F</h1>
+
+      <p class="masthead__side masthead__side--right">
+        Technology<br>//<br>Programming<br>//<br>Web Development<br>//<br>Digital Creativity
+      </p>
+    </section>
+
+    <!-- ===== INTRO ===== -->
+    <section class="intro">
+      <p>
+        We are students from first-year Bachelor of Science in Information
+        Technology at Quezon City University—with a strong interest in
+        technology, programming, web development, and digital creativity
+      </p>
+    </section>
+
+    <!--
+        This is the "FACES BEHIND THE STORY" section.
+        id="faces" is like a name tag for this section.
+        The "About Us" link in the menu uses this name tag (href="#faces")
+        to know where to scroll to. The names must match exactly.
+    -->
+    <section class="faces" id="faces"> 
+      <h2 class="section-title">
+        <span class="star" aria-hidden="true">★</span>
+        The Faces Behind the Story
+        <span class="star" aria-hidden="true">★</span>
+      </h2>
+
+      <!--
+        The photo IS the link. Grayscale by default, full color on hover/focus.
+        Change href to whatever page you want it to open.
+        Replace images/group-photo.png with your own picture.
+      -->
+      <a href="about.html" class="photo-link" aria-label="Meet the team">
+        <img src="images/group-photo.png" alt="Group photo of the SBIT-1F members">
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>SCHOOL PURPOSES ONLY - 2026</p>
+  </footer>
+
+</body>
+</html>
