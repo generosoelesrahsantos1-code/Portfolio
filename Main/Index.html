@@ -5,88 +5,179 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>News Portfolio | SBIT - 1F</title>
 
-  <!-- Preconnect to Google Fonts, Responsible for the Fonts Used in the Design -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
-  
-  <!-- Link to the JavaScript file for interactive functionality -->
-  <script src="../script.js" defer></script> <!-- The defer attribute ensures the script runs after the HTML is fully parsed. -->
-  <!-- We add ../ for the relative path, like if it is outside of the current folder -->
-  <!-- If it is inside the same folder, you can use just the filename -->
-  <!-- If it is in a subfolder (not the root folder), you can use the relative path like ../subfolder name/ -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
-  <!-- Link to the CSS file for styling the page -->
-  <link rel="stylesheet" href="index.css">
+  <script src="script.js" defer></script>
+  <script src="collage.js" defer></script>
+  <link rel="stylesheet" href="Index.css">
 </head>
 <body id="index">
 
+  <!-- Decorative burgundy corners (top-left and bottom-right) -->
+  <div class="corner corner--tl" aria-hidden="true"></div>
+  <div class="corner corner--br" aria-hidden="true"></div>
+
   <!-- ===== TOP BAR or HEADER ===== -->
   <header class="topbar">
-    <a href="index.html" class="topbar__logo">News Portfolio</a>
+    <div class="topbar__inner">
+      <div class="topbar__row">
+        <a href="index.html" class="topbar__logo">News Portfolio</a>
 
-    <nav class="topbar__nav" aria-label="Main navigation">
-      <a href="#index" aria-current="page">Home</a>
-      <a href="#faces">About Us</a> <!-- Link to the "Faces Behind the Story" section. 
-      Instead of normal href that goes to another page, we used an anchor link (#): 
-      it scrolls to a spot on this same page — it finds the id -->
-      <a href="project.html">Our Project</a>
-    </nav>
+        <nav class="topbar__nav" aria-label="Main navigation">
+          <a href="#index" aria-current="page">Home</a>
+          <a href="#faces">About Us</a>
+        </nav>
 
-    <span class="topbar__group">Group 3</span>
+        <span class="topbar__group">Group 3</span>
+      </div>
+    </div>
   </header>
 
-  <main class="page">
+  <main class="frame">
 
     <!-- ===== MASTHEAD ===== -->
     <section class="masthead">
+
+      <!-- the burgundy orbit swoosh around the title -->
+      <svg class="masthead__swoosh" viewBox="0 60 1240 230" aria-hidden="true">
+        <path d="M262 232 C255 262 300 281 400 273 C480 267 545 249 586 228 C520 252 440 262 372 262 C310 262 268 252 262 232 Z"/>
+        <path d="M262 232 C262 200 300 176 348 168" class="thin"/>
+        <path d="M705 119 C800 82 915 66 972 78 C1003 88 996 124 955 166 C985 125 985 98 960 88 C905 72 800 90 705 119 Z"/>
+      </svg>
+
       <p class="masthead__side masthead__side--left">
-        Quezon City<br>University<br>//<br>BS Information<br>Technology
+        Information <br>Technology <br>of <br>Quezon City <br>University
       </p>
 
-      <h1 class="masthead__title">SBIT - 1F</h1>
+      <h1 class="masthead__title" aria-label="SBIT - 1F">SBIT<i class="dash" aria-hidden="true"></i><span>1F</span></h1>
+
+      <span class="sparkle masthead__sparkle" aria-hidden="true"></span>
 
       <p class="masthead__side masthead__side--right">
-        Technology<br>//<br>Programming<br>//<br>Web Development<br>//<br>Digital Creativity
+        Technology <i>//</i><br>Programming <i>//</i><br>Web Development <i>//</i><br>Digital Creativity <i>//</i>
       </p>
     </section>
 
     <!-- ===== INTRO ===== -->
     <section class="intro">
       <p>
-        We are students from first-year Bachelor of Science in Information
-        Technology at Quezon City University—with a strong interest in
-        technology, programming, web development, and digital creativity
+        We are students from first-year Bachelor of Science in<br>
+        Information Technology at Quezon City University—with a<br>
+        strong interest in technology, programming, web<br>
+        development, and digital creativity
       </p>
+
+      <div class="divider" aria-hidden="true">
+        <span></span><i class="sparkle"></i><span></span>
+      </div>
     </section>
 
     <!--
-        This is the "FACES BEHIND THE STORY" section.
-        id="faces" is like a name tag for this section.
-        The "About Us" link in the menu uses this name tag (href="#faces")
-        to know where to scroll to. The names must match exactly.
+      "FACES BEHIND THE STORY" section (id="faces" is the target of the "About Us" link).
+      Every photo and name is placed with left / top / width in % of the .collage box,
+      so the whole picture scales together on any screen.
     -->
-    <section class="faces" id="faces"> 
+    <section class="faces" id="faces">
       <h2 class="section-title">
-        <span class="star" aria-hidden="true">★</span>
-        The Faces Behind the Story
-        <span class="star" aria-hidden="true">★</span>
+        <i class="sparkle" aria-hidden="true"></i>
+        <span>The <em>Faces</em> Behind the Story</span>
+        <i class="sparkle" aria-hidden="true"></i>
       </h2>
 
-      <!--
-        The photo IS the link. Grayscale by default, full color on hover/focus.
-        Change href to whatever page you want it to open.
-        Replace images/group-photo.png with your own picture.
-      -->
-      <a href="about.html" class="photo-link" aria-label="Meet the team">
-        <img src="images/group-photo.png" alt="Group photo of the SBIT-1F members">
-      </a>
+      <div class="collage">
+
+        <!-- decorations (behind the people) -->
+        <div class="collage__circle" aria-hidden="true"></div>
+
+        <svg class="collage__orbit" viewBox="0 0 1240 660" aria-hidden="true">
+          <defs>
+            <mask id="orbitMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1240" height="660">
+              <rect width="1240" height="660" fill="#fff"/>
+              <ellipse cx="640" cy="360" rx="295" ry="300" fill="#000"/>
+            </mask>
+          </defs>
+          <ellipse cx="602" cy="362" rx="545" ry="125" transform="rotate(-17 602 362)" mask="url(#orbitMask)"/>
+        </svg>
+
+        <i class="sparkle collage__sparkle collage__sparkle--l" aria-hidden="true"></i>
+        <i class="sparkle collage__sparkle collage__sparkle--r" aria-hidden="true"></i>
+
+        <svg class="collage__checker collage__checker--r" viewBox="0 0 138 69" aria-hidden="true"><rect x="23" y="0" width="23" height="23"/><rect x="69" y="0" width="23" height="23"/><rect x="115" y="0" width="23" height="23"/><rect x="0" y="23" width="23" height="23"/><rect x="46" y="23" width="23" height="23"/><rect x="92" y="23" width="23" height="23"/><rect x="23" y="46" width="23" height="23"/><rect x="69" y="46" width="23" height="23"/></svg>
+        <svg class="collage__checker collage__checker--l" viewBox="0 0 69 46" aria-hidden="true"><rect x="0" y="0" width="23" height="23"/><rect x="46" y="0" width="23" height="23"/><rect x="23" y="23" width="23" height="23"/></svg>
+
+        <!-- people + names -->
+        <!-- BARREDO -->
+        <div class="member member--back">
+          <a href="barredo.html" class="member__photo" aria-label="Meet Barredo"
+             style="left:30.71%; top:6.67%; width:11.31%;">
+            <img src="../Images/barredo.png" alt="Barredo">
+          </a>
+          <a href="barredo.html" class="member__name member__name--line-r"
+             style="left:16.13%; top:10.91%;">BARREDO</a>
+        </div>
+
+        <!-- GENEROSO -->
+        <div class="member member--back">
+          <a href="../Esrah/generoso.html" class="member__photo" aria-label="Meet Generoso"
+             style="left:44.56%; top:8.37%; width:12.46%;">
+            <img src="../Images/generoso.png" alt="Generoso">
+          </a>
+          <a href="../Esrah/generoso.html" class="member__name member__name--tick-d member__name--center"
+             style="left:50.81%; top:0.91%;">EL ESRAH GENEROSO</a>
+        </div>
+
+        <!-- ARANETA -->
+        <div class="member member--back">
+          <a href="araneta.html" class="member__photo" aria-label="Meet Araneta"
+             style="left:59.13%; top:8.94%; width:10.34%;">
+            <img src="../Images/araneta.png" alt="Araneta">
+          </a>
+          <a href="araneta.html" class="member__name member__name--diag"
+             style="left:72.98%; top:10.00%;">ARANETA</a>
+        </div>
+
+        <!-- FEROLINO -->
+        <div class="member member--front">
+          <a href="ferolino.html" class="member__photo" aria-label="Meet Ferolino"
+             style="left:28.53%; top:35.64%; width:20.32%;">
+            <img src="../Images/ferolino.png" alt="Ferolino">
+          </a>
+          <a href="ferolino.html" class="member__name member__name--line-r2"
+             style="left:12.10%; top:71.21%;">FEROLINO</a>
+        </div>
+
+        <!-- RABINO -->
+        <div class="member member--front">
+          <a href="rabino.html" class="member__photo" aria-label="Meet Rabino"
+             style="left:45.04%; top:36.78%; width:12.34%;">
+            <img src="../Images/rabino.png" alt="Rabino">
+          </a>
+          <a href="rabino.html" class="member__name member__name--tick-u member__name--center"
+             style="left:51.21%; top:90.61%;">RABINO</a>
+        </div>
+
+        <!-- MALAPIT -->
+        <div class="member member--front">
+          <a href="malapit.html" class="member__photo" aria-label="Meet Malapit"
+             style="left:55.93%; top:31.67%; width:15.60%;">
+            <img src="../Images/malapit.png" alt="Malapit">
+          </a>
+          <a href="malapit.html" class="member__name member__name--line-l"
+             style="left:77.42%; top:66.67%;">MALAPIT</a>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>SCHOOL PURPOSES ONLY - 2026</p>
+  <footer class="footer">
+    <div class="footer__inner">
+      <svg class="barcode" viewBox="0 0 150 52" aria-hidden="true"><rect x="0" y="0" width="2" height="52"/><rect x="5" y="0" width="2" height="52"/><rect x="9" y="0" width="1" height="52"/><rect x="12" y="0" width="2" height="52"/><rect x="16" y="0" width="3" height="52"/><rect x="22" y="0" width="1" height="52"/><rect x="25" y="0" width="2" height="52"/><rect x="32" y="0" width="1" height="52"/><rect x="36" y="0" width="1" height="52"/><rect x="42" y="0" width="1" height="52"/><rect x="45" y="0" width="1" height="52"/><rect x="48" y="0" width="3" height="52"/><rect x="56" y="0" width="1" height="52"/><rect x="60" y="0" width="1" height="52"/><rect x="64" y="0" width="2" height="52"/><rect x="71" y="0" width="1" height="52"/><rect x="74" y="0" width="3" height="52"/><rect x="81" y="0" width="3" height="52"/><rect x="87" y="0" width="1" height="52"/><rect x="91" y="0" width="2" height="52"/><rect x="95" y="0" width="3" height="52"/><rect x="100" y="0" width="3" height="52"/><rect x="105" y="0" width="3" height="52"/><rect x="111" y="0" width="2" height="52"/><rect x="118" y="0" width="2" height="52"/><rect x="125" y="0" width="3" height="52"/><rect x="133" y="0" width="2" height="52"/><rect x="139" y="0" width="1" height="52"/><rect x="143" y="0" width="4" height="52"/></svg>
+      <p class="footer__note">School purposes only - 2026</p>
+      <p class="footer__tagline">Learn. Create. Innovate.</p>
+    </div>
   </footer>
 
 </body>
