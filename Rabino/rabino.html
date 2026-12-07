@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veejay P. Rabino</title>
+
+  <!-- Same fonts as the home page + Playfair Display for the big headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;0,700;1,400&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Link to the JavaScript file for interactive functionality -->
+  <script src="../Main/script.js" defer></script>
+
+  <!-- This page has its own CSS file -->
+  <link rel="stylesheet" href="../Esrah/generoso.css">
+</head>
+<body id="top">
+
+  <!-- Decorative burgundy corners (top-left and bottom-right) -->
+  <div class="corner corner--tl" aria-hidden="true"></div>
+  <div class="corner corner--br" aria-hidden="true"></div>
+
+  <!-- ===== TOP BAR or HEADER (same as the home page) ===== -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <div class="topbar__row">
+        <nav class="topbar__nav" aria-label="Main navigation">
+          <!-- These go back to the home page. #faces is an anchor link to a spot on that page -->
+          <a href="../Main/index.html">Home</a>
+          <a href="../Main/index.html#faces" aria-current="page">About Us</a>
+        </nav>
+
+        <span class="topbar__group">Group 3</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="frame">
+
+    <!-- ===== MASTHEAD (SBIT - 1F) — same as the home page ===== -->
+    <section class="masthead">
+
+      <!-- the burgundy orbit swoosh around the title -->
+      <svg class="masthead__swoosh" viewBox="0 60 1240 230" aria-hidden="true">
+        <path d="M262 232 C255 262 300 281 400 273 C480 267 545 249 586 228 C520 252 440 262 372 262 C310 262 268 252 262 232 Z"/>
+        <path d="M262 232 C262 200 300 176 348 168" class="thin"/>
+        <path d="M705 119 C800 82 915 66 972 78 C1003 88 996 124 955 166 C985 125 985 98 960 88 C905 72 800 90 705 119 Z"/>
+      </svg>
+
+      <p class="masthead__side masthead__side--left">
+        Quezon City <br>University <br>of <br>Information <br>Technology
+      </p>
+
+      <h1 class="masthead__title" aria-label="SBIT - 1F">SBIT<i class="dash" aria-hidden="true"></i><span>1F</span></h1>
+
+      <span class="sparkle masthead__sparkle" aria-hidden="true"></span>
+
+      <p class="masthead__side masthead__side--right">
+        Technology <i>//</i><br>Programming <i>//</i><br>Web Development <i>//</i><br>Digital Creativity <i>//</i>
+      </p>
+    </section>
+
+    <!-- ===== MEMBER PROFILE ===== -->
+    <main class="profile">
+
+      <!-- LEFT COLUMN: portrait + about me -->
+      <section class="profile__left">
+        <h2 class="profile__heading"><span>Member</span> <span class="accent">Profile</span></h2>
+
+        <figure class="photo photo--portrait">
+          <img class="profile__portrait" src="rabino1 (not edited).jpg" alt="The portrait photo">
+          <figcaption class="photo__count">01 / 06</figcaption>
+        </figure>
+
+        <h3 class="about__title">About Me</h3>
+        <p class="about__text">
+          Hi! I’m Veejay, a student from Quezon City University, 
+          I'm a BSIT student who loves to play video games since childhood. 
+          Playing video games is the reason why I want to pursue this course, 
+          it is also a way for me to relax and enjoy. I also love to watch K-Drama, Anime, and Marvel movies. 
+          I also love to listen to music, especially a calm music.
+        </p>
+      </section>
+
+      <!-- RIGHT COLUMN: big photo, name, facts, favourite music -->
+      <section class="profile__right">
+        <figure class="photo photo--cover">
+          <i class="sparkle photo__spark photo__spark--lg" aria-hidden="true"></i>
+          <i class="sparkle photo__spark photo__spark--sm" aria-hidden="true"></i>
+          <img class="profile__cover" src="rabino2.jpg" alt="Selfie photo">
+        </figure>
+
+        <!-- first part of the name = black, last name = burgundy -->
+        <h2 class="profile__name">VEEJAY P. <span>RABINO</span></h2>
+
+        <div class="details">
+
+          <!-- dl = a list of "label + value" pairs (term and description) -->
+          <dl class="facts">
+            <div class="fact">
+              <dt>Birthday</dt>
+              <dd>March 28, 2008</dd>
+            </div>
+            <div class="fact">
+              <dt>Sports</dt>
+              <dd>Basketball</dd>
+            </div>
+            <div class="fact">
+              <dt>Dream Job</dt>
+              <dd>Game Developer</dd>
+            </div>
+            <div class="fact">
+              <dt>Favourite Quote</dt>
+              <dd class="fact__quote">“With great power, comes with great responsibility”</dd>
+            </div>
+          </dl>
+
+          <div class="music">
+            <h3 class="music__title">Favourite Music</h3>
+            <figure class="photo photo--music">
+              <img class="music__cover" src="Paraluman Cover.jpg" alt="Favourite music album cover">
+            </figure>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== INTEREST + ACADEMICS ===== -->
+    <section class="lists">
+
+      <div class="lists__col">
+        <h2 class="lists__title"><span>Interest</span></h2>
+        <ul class="interest">
+          <li>Gaming</li>
+          <li>Watching Anime</li>
+          <li>Marvel Movies</li>
+        </ul>
+      </div>
+
+      <div class="lists__col">
+        <h2 class="lists__title"><span>Academics</span></h2>
+        <ul class="academics">
+          <li>
+            Elementary (2014-2020)
+            <ul>
+              <li>Melencio M. Castelo Elementary School</li>
+            </ul>
+          </li>
+          <li>
+            Junior High School (2020-2024)
+            <ul>
+              <li>Ismael Mathay Senior High School</li>
+            </ul>
+          </li>
+          <li>
+            Senior High School (2024-2026)
+            <ul>
+              <li>Ismael Mathay Senior High School</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <svg class="barcode" viewBox="0 0 150 52" aria-hidden="true"><rect x="0" y="0" width="2" height="52"/><rect x="5" y="0" width="2" height="52"/><rect x="9" y="0" width="1" height="52"/><rect x="12" y="0" width="2" height="52"/><rect x="16" y="0" width="3" height="52"/><rect x="22" y="0" width="1" height="52"/><rect x="25" y="0" width="2" height="52"/><rect x="32" y="0" width="1" height="52"/><rect x="36" y="0" width="1" height="52"/><rect x="42" y="0" width="1" height="52"/><rect x="45" y="0" width="1" height="52"/><rect x="48" y="0" width="3" height="52"/><rect x="56" y="0" width="1" height="52"/><rect x="60" y="0" width="1" height="52"/><rect x="64" y="0" width="2" height="52"/><rect x="71" y="0" width="1" height="52"/><rect x="74" y="0" width="3" height="52"/><rect x="81" y="0" width="3" height="52"/><rect x="87" y="0" width="1" height="52"/><rect x="91" y="0" width="2" height="52"/><rect x="95" y="0" width="3" height="52"/><rect x="100" y="0" width="3" height="52"/><rect x="105" y="0" width="3" height="52"/><rect x="111" y="0" width="2" height="52"/><rect x="118" y="0" width="2" height="52"/><rect x="125" y="0" width="3" height="52"/><rect x="133" y="0" width="2" height="52"/><rect x="139" y="0" width="1" height="52"/><rect x="143" y="0" width="4" height="52"/></svg>
+
+      <svg class="footer__orbit" viewBox="0 0 230 120" aria-hidden="true"><path d="M4 118 C50 70 130 22 226 8"/></svg>
+      <i class="sparkle footer__sparkle" aria-hidden="true"></i>
+
+      <p class="footer__note">School purposes only - 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
